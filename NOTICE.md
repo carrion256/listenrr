@@ -1,8 +1,7 @@
 # Third-party components
 
-listenrr's own code is dual licensed under Apache-2.0 or MIT (see `LICENSE-APACHE` and
-`LICENSE-MIT`). It builds on, downloads or is designed to work with the projects below. They keep
-their own licences. Check each one yourself before you redistribute anything.
+listenrr's own code is licensed under the MIT + NO CLAUDE License (MITNC-1.0) (see `LICENSE`). It
+builds on, downloads or is designed to work with the projects below. They keep their own licences. Check each one yourself before you redistribute anything.
 
 | Component | How it is used | Licence (as published upstream) |
 |---|---|---|

@@ -264,5 +264,5 @@ you can tune offline.
 
 ## Licence
 
-Dual licensed under either of [Apache License 2.0](LICENSE-APACHE) or [MIT](LICENSE-MIT), at your
-option. See [`NOTICE.md`](NOTICE.md) for third-party components and models.
+Licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). See [`NOTICE.md`](NOTICE.md)
+for third-party components and models.

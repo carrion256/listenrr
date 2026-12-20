@@ -2,6 +2,7 @@
 name = "listenrr"
 version = "0.1.0"
 edition = "2021"
+license-file = "LICENSE"
 description = "Luna voice backend: central wake detection, capture, verify gate and Home Assistant Assist entry"
 publish = false
 
